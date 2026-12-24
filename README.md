@@ -35,3 +35,8 @@ CORE_IMAGE_EXTRA_INSTALL += "packagegroup-hermes"
 2. 回到 `yocto-rk3566` 更新 `kas/features/hermes.yml` 中的 `repos.meta-hermes.commit` 为新 40 位 SHA，触发 CI 构建与验证。
 
 本仓为**公开仓**，严禁提交密钥、`.env`、订阅配置或第三方资料。
+
+## Maintainer & Patches
+
+- Maintainer: rf-s-ca <300875045+rf-s-ca@users.noreply.github.com>
+- Patches: Submit pull requests or patches via https://github.com/rf-s-ca-us/meta-hermes
